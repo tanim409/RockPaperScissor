@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  height: 50px;
+  background-color: rgb(2, 83, 56);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+body {
+  background: #222f3d;
+  text-align: center;
+}
+.image_container {
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+
+.choice {
+  height: 170px;
+  width: 170px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+img {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.choice:hover {
+  cursor: pointer;
+  background-color: black;
+}
+.score_board {
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  color: white;
+}
+#player_score,
+#computer_score {
+  color: white;
+  font-size: 1.5rem;
+}
+.message-container {
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  margin-top: 2rem;
+  height: 200px;
+  width: 200px;
+}
+.msg {
+  margin-top: 10rem;
+  font-size: 50px;
+}
+.start-button {
+  margin-top: 5rem;
+  height: 50px;
+  width: 120px;
+  border-radius: 10%;
+  font-size: 20px;
+}
+#resetButton{
+    height: 50px;
+    width: 130px;
+    font-size: 20px;
+    margin-bottom: 5%;
+}
+
+.image_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+.item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.name{
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    
+}
+
+.hide{
+    display: none;
+}
